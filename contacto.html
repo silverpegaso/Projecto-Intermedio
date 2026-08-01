@@ -3,22 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Café Aroma - Contacto</title>
+  <title>Vivero Fuji Garden Center - Contacto</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="./css/styles.css" />
+
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header>
     <nav class="navbar">
-      <a href="./index.html" class="logo"><i class="fa-solid fa-mug-hot"></i>Café Aroma</a>
+      <a href="./index.html" class="logo"> <img src="./img/logo.png" alt="Logo Fuji Garden Center">  VIVERO Fuji Garden Center</a>
       <ul class="nav-links">
         <li><a href="./index.html">Inicio</a></li>
-        <li><a href="./productos.html">Nuestro Café</a></li>
-        <li><a href="./galeria.html">Galería</a></li>
+        <li><a href="./productos.html">Productos</a></li>
+        <li><a href="./quienes.html">Quienes Somos</a></li>
         <li><a href="./contacto.html" class="active">Contacto</a></li>
       </ul>
     </nav>
@@ -27,7 +24,7 @@
   <main>
     <h1 class="page-title">Contacto</h1>
 
-    <!-- Formulario semántico: label asociado a cada input mediante for/id -->
+   
     <section class="contact-section">
       <form action="#" method="POST">
         <div class="form-group">
@@ -49,15 +46,15 @@
           <label for="reason">Motivo de contacto</label>
           <select id="reason" name="reason" required>
             <option value="" disabled selected>Seleccioná una opción</option>
-            <option value="reserva">Reserva de mesa</option>
-            <option value="eventos">Pedidos para eventos</option>
+            <option value="consultas">Consultas</option>
+            <option value="pedidos">Pedidos a domicilio</option>
             <option value="trabajo">Trabajá con nosotros</option>
             <option value="otro">Otro</option>
           </select>
         </div>
 
         <fieldset>
-          <legend>¿Es tu primera vez en Café Aroma?</legend>
+          <legend>¿Es tu primera vez en el Vivero?</legend>
           <div class="radio-group">
             <div>
               <input type="radio" id="first-yes" name="first-visit" value="si" required />
@@ -86,7 +83,7 @@
   <footer>
     <ul class="footer-nav">
       <li><a href="./index.html">Inicio</a></li>
-      <li><a href="./productos.html">Nuestro Café</a></li>
+      <li><a href="./productos.html">Productos</a></li>
       <li><a href="./quienes.html">Quienes Somos</a></li>
       <li><a href="./contacto.html">Contacto</a></li>
     </ul>
