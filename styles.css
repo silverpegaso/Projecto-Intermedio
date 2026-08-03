@@ -61,8 +61,6 @@
   url("./img/background-img.jpg");
   background-size:cover ;
   background-position: center;
-  max-width: var(--max-width);
-  margin: 0 auto;
   padding: 1rem 2rem 3rem;
 }
 
@@ -222,7 +220,7 @@ legend {
   --color-dark: #116644;      /* header/footer */
   --color-accent: #ff7799;    /* crema/latte, para hovers y detalles */
   --color-bg: #ffeeff;
-  --color-text: #ffbbdd;
+  --color-text: #f5cce0;
   --color-white: #ffffff;
 
   --font-heading: 'Fraunces', serif;
@@ -238,7 +236,7 @@ legend {
 }
 
 body {
-  font-family: var(--font-body);
+  font-family: "Poppins", sans-serif;
   background-color: var(--color-bg);
   color: var(--color-text);
   line-height: 1.6;
