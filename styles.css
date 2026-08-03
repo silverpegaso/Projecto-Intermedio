@@ -20,7 +20,7 @@
 
 .hero {
   width: 100%;
-  min-height: 80vh; /* cumple el "al menos 80%" pedido en la consigna */
+  min-height: 80vh; 
   background-image: linear-gradient(rgba(44, 24, 16, 0.55), rgba(44, 24, 16, 0.55)),
   url("./img/background-img.jpg");
   background-size: cover;
@@ -193,7 +193,7 @@ legend {
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  flex: 1 1 280px; /* crece/encoge pero nunca baja de 280px: ahí hace wrap */
+  flex: 1 1 280px; 
   max-width: 320px;
   display: flex;
   flex-direction: column;
@@ -218,7 +218,7 @@ legend {
 }
 
 .card-body p {
-  flex: 1; /* empuja el botón al fondo aunque los textos tengan distinto largo */
+  flex: 1; 
   font-size: 0.95rem;
 }
 
@@ -226,9 +226,9 @@ legend {
 
 
 :root {
-  --color-primary: #008844;   /* marrón café, para acentos y botones */
-  --color-dark: #116644;      /* header/footer */
-  --color-accent: #ff7799;    /* crema/latte, para hovers y detalles */
+  --color-primary: #008844;   
+  --color-dark: #116644;      
+  --color-accent: #ff7799;    
   --color-bg: #ffeeff;
   --color-text: #f5cce0;
   --color-white: #ffffff;
@@ -242,7 +242,7 @@ legend {
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box; /* el padding y el border ya no rompen el ancho declarado */
+  box-sizing: border-box;
 }
 
 body {
@@ -250,8 +250,7 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text);
   line-height: 1.6;
-  /* Flexbox en columna a nivel body: el footer siempre queda al final,
-     incluso en páginas con poco contenido. */
+
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -262,7 +261,7 @@ h1, h2, h3 {
 }
 
 img {
-  max-width: 100%; /* ninguna imagen puede romper el layout ni provocar scroll horizontal */
+  max-width: 100%; 
   display: block;
 }
 
@@ -372,7 +371,7 @@ footer {
   color: var(--color-white);
   text-align: center;
   padding: 2.5rem 1rem;
-  margin-top: auto; /* junto con el flex del body, empuja el footer abajo */
+  margin-top: auto; 
 }
 
 .footer-nav {
@@ -400,7 +399,7 @@ footer {
 }
 
 
-/*ajuste de estilos para pantallas pequeñas (responsive design)*/
+
 
 @media (max-width: 768px) {
   .navbar {
